@@ -1,0 +1,12 @@
+{
+ "model": "per-team v2",
+ "n_val_comps": 256,
+ "cv_top10_rho": 0.42,
+ "cv_whole_rho": 0.36,
+ "cv_low_median": 0.007575757575757575,
+ "cv_high_median": 0.06538737524031868,
+ "team_auc_cv": 0.794,
+ "test_top10_rho": 0.58,
+ "test_team_auc": 0.846,
+ "ready_to_share": true
+}

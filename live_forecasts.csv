@@ -1,0 +1,5 @@
+measured_at,Title,Slug,deadline,days_left,teams,top10_risk,whole_risk,pred_top10,pred_whole,reasons
+2026-12-12 10:16,Enveda CASMI 2026 - Molecule ID From Mass Spectra,enveda-CASMI26-molecule-id-mass-spectra,2026-12-14,2,7302,HIGH (96th pct),HIGH (96th pct),0.73,0.1469,Code competition ↑; Top-10 bunching ↑; Ties in top 10% ↑
+2026-12-12 10:16,Predicting Employee Attrition,playground-series-s6e12,2026-12-31,19,1555,MEDIUM (75th pct),LOW (45th pct),0.5052,0.05,Ties in top 10% ↑; Code competition ↓; Public LB % ↓
+2026-12-12 10:16,Name That LLM,name-that-llm,2027-01-14,33,9212,HIGH (95th pct),HIGH (87th pct),0.7222,0.1056,Ties in top 10% ↑; Number of teams ↑; Code competition ↑
+2026-12-12 10:16,Google Quantum AI - Verifiable Quantum Circuit Compilation,google-verifiable-quantum-circuit-compilation,2027-01-20,39,4680,HIGH (96th pct),MEDIUM (54th pct),0.7335,0.0606,Code competition ↓; Subs per team ↑; Top-10 bunching ↑
