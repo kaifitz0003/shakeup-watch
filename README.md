@@ -3,14 +3,14 @@
 Shake-up Watch forecasts, before the deadline, how likely a Kaggle leaderboard is to reshuffle
 when the hidden test set is revealed — and each top team's chance of staying in the top 10%.
 **Try it:** https://shakeup-watch.streamlit.app/
+
 ## Why it matters
 
 During a Kaggle competition, the public leaderboard scores only part of the test set. The final
-ranking uses the hidden rest. Sometimes the before and after rankings are simular. More often, 
-the top of the board reshuffles completely (a "shake-up"), causing many top scorers on the public 
-leaderboard to fall significantly on the private final leaderboard. 
-Competitors can see their own validation scores, but not how noisy everyone else's position is. 
-Shake-up Watch estimates that from the leaderboard itself.
+ranking uses the hidden rest. Usually the top of the leaderboard mostly holds, but sometimes it
+reshuffles heavily (a "shake-up"), and many top public-leaderboard teams fall far on the private
+leaderboard. Competitors can see their own validation scores, but not how noisy everyone else's
+position is. Shake-up Watch estimates that from the leaderboard itself.
 
 ## What it does
 
@@ -55,6 +55,7 @@ than ones rated LOW (0.065 vs 0.008).
 **Honest note:** most of the team-level skill comes from one input — how far a team's score is
 above the top-10% line compared with the field's spread. That alone reaches an AUC of 0.80–0.82.
 The model adds calibrated probabilities and competition-level context on top.
+
 ### Live track record
 
 **CASMI 2026** (forecast made 1.6 days before the deadline, before the Dec 12 recalibration):
@@ -62,6 +63,7 @@ rated **HIGH** risk (96th percentile). Actual top-10% shake-up: 0.069, about 3×
 median (73rd percentile) — **call correct**. Team-level: AUC 0.72; 31.8% of top-10% teams stayed
 vs 26.6% predicted, so the probabilities were somewhat cautious, as expected before recalibration.
 Brier score 0.182 vs 0.217 for a no-skill baseline.
+
 ## Key findings
 
 1. **Score margin matters more than rank.** Rank alone reaches an AUC of only 0.63–0.72;
