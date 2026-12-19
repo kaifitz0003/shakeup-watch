@@ -55,7 +55,13 @@ than ones rated LOW (0.065 vs 0.008).
 **Honest note:** most of the team-level skill comes from one input — how far a team's score is
 above the top-10% line compared with the field's spread. That alone reaches an AUC of 0.80–0.82.
 The model adds calibrated probabilities and competition-level context on top.
+### Live track record
 
+**CASMI 2026** (forecast made 1.6 days before the deadline, before the Dec 12 recalibration):
+rated **HIGH** risk (96th percentile). Actual top-10% shake-up: 0.069, about 3× the historical
+median (73rd percentile) — **call correct**. Team-level: AUC 0.72; 31.8% of top-10% teams stayed
+vs 26.6% predicted, so the probabilities were somewhat cautious, as expected before recalibration.
+Brier score 0.182 vs 0.217 for a no-skill baseline.
 ## Key findings
 
 1. **Score margin matters more than rank.** Rank alone reaches an AUC of only 0.63–0.72;
