@@ -3,6 +3,7 @@
 Shake-up Watch forecasts, before the deadline, how likely a Kaggle leaderboard is to reshuffle
 when the hidden test set is revealed — and each top team's chance of staying in the top 10%.
 **Try it:** https://shakeup-watch.streamlit.app/
+**Research notebook:** https://www.kaggle.com/code/blocrite/when-do-kaggle-leaderboards-shake-up
 ## Why it matters
 
 During a Kaggle competition, the public leaderboard scores only part of the test set. The final
