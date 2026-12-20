@@ -3,3 +3,5 @@ lb/
 __pycache__/
 check_ties.py
 why_team.py
+Teams.csv*
+Competitions.csv*

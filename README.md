@@ -58,11 +58,13 @@ above the top-10% line compared with the field's spread. That alone reaches an A
 The model adds calibrated probabilities and competition-level context on top.
 ### Live track record
 
-**CASMI 2026** (forecast made 1.6 days before the deadline, before the Dec 12 recalibration):
+**CASMI 2026** (forecast 1.6 days before the deadline, before the Dec 12 recalibration):
 rated **HIGH** risk (96th percentile). Actual top-10% shake-up: 0.069, about 3× the historical
-median (73rd percentile) — **call correct**. Team-level: AUC 0.72; 31.8% of top-10% teams stayed
-vs 26.6% predicted, so the probabilities were somewhat cautious, as expected before recalibration.
-Brier score 0.182 vs 0.217 for a no-skill baseline.
+median (73rd percentile) — **call correct**. Team level: AUC 0.72; 31.8% of the forecast cohort
+ended in the private top 10% vs 26.6% predicted. That low number came mostly from one giant tie:
+1,012 teams shared the exact score sitting on the top-10% line, and only about 300 could fit inside
+it. For the 421 teams clearly above the line, 61% kept a private top-10% place, matching the 61.9%
+for all final public top-10% teams. Thanks to Georgy Mamarin for prompting this check.
 ## Key findings
 
 1. **Score margin matters more than rank.** Rank alone reaches an AUC of only 0.63–0.72;
