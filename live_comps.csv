@@ -1,10 +1,11 @@
 Id,Title,Slug,DeadlineDate,lb_pct,max_daily_subs,log_data_bytes,kernels_only,is_research,higher_is_better,is_playground
 125226,Predicting Employee Attrition,playground-series-s6e12,12/31/2026 23:59:00,20,5,17.38798197442865,0,0,1,1
-143318,Enveda CASMI 2026 - Molecule ID From Mass Spectra,enveda-CASMI26-molecule-id-mass-spectra,12/14/2026 23:59:00,31,5,21.832583972973403,1,0,1,0
 161954,Google Quantum AI - Verifiable Quantum Circuit Compilation,google-verifiable-quantum-circuit-compilation,01/20/2027 23:59:00,50,5,18.670083001866903,0,0,1,0
 162982,NFL Big Data Bowl 2027,nfl-big-data-bowl-2027,01/06/2027 23:59:00,30,5,20.05523765025854,0,0,0,0
-165501,Generalist Gaming Agent,generalist-gaming-agent,03/01/2027 23:59:00,50,5,19.7331117168516,1,1,1,0
+165501,Generalist Gaming Agent,generalist-gaming-agent,03/01/2027 23:59:00,50,1,19.7331117168516,1,1,1,0
 168019,The Pokémon Company - PTCG AI Battle Challenge Playground,the-pokemon-company-ptcg-ai-battle-challenge-playground,01/08/2027 23:59:59,30,5,14.84321600180934,0,0,1,1
 170484,Name That LLM,name-that-llm,01/14/2027 23:59:00,40,5,13.681751710902523,1,0,1,0
+176269,Novartis - Breast Cancer Progression Prediction,novartis-breastcancer,03/18/2027 23:59:00,35,3,12.393638758896836,1,0,1,0
 178013,Google - Agent Harness on Physical-Engineering's Last Exam,physical-engineerings-last-exam,01/05/2027 23:59:59,30,1,5.3612921657094255,0,0,0,0
+179593,PetFinder.my - AI Fur Good,petfinder-ai-fur-good,02/28/2027 23:59:59,30,5,21.86259714171268,0,1,0,0
 185236,5-Day AI Evaluation Intensive Course with Google,5-day-ai-evaluation-intensive-course-with-google,01/29/2027 12:59:59,30,5,5.3612921657094255,0,0,0,0

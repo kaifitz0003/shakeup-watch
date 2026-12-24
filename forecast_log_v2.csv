@@ -3,3 +3,7 @@ measured_at,Title,Slug,deadline,days_left,teams,top10_risk,whole_risk,pred_top10
 2026-12-12 10:16,Predicting Employee Attrition,playground-series-s6e12,2026-12-31,19,1555,MEDIUM (75th pct),LOW (45th pct),0.5052,0.05,Ties in top 10% ↑; Code competition ↓; Public LB % ↓
 2026-12-12 10:16,Name That LLM,name-that-llm,2027-01-14,33,9212,HIGH (95th pct),HIGH (87th pct),0.7222,0.1056,Ties in top 10% ↑; Number of teams ↑; Code competition ↑
 2026-12-12 10:16,Google Quantum AI - Verifiable Quantum Circuit Compilation,google-verifiable-quantum-circuit-compilation,2027-01-20,39,4680,HIGH (96th pct),MEDIUM (54th pct),0.7335,0.0606,Code competition ↓; Subs per team ↑; Top-10 bunching ↑
+2026-12-24 12:06,Predicting Employee Attrition,playground-series-s6e12,2026-12-31,7,2779,LOW (42th pct),LOW (6th pct),0.3408,0.0097,Code competition ↓; Dataset size ↓; Top-10 bunching ↓
+2026-12-24 12:06,Name That LLM,name-that-llm,2027-01-14,21,11357,HIGH (90th pct),HIGH (94th pct),0.6374,0.1305,Ties in top 10% ↑; Code competition ↑; Number of teams ↑
+2026-12-24 12:06,Google Quantum AI - Verifiable Quantum Circuit Compilation,google-verifiable-quantum-circuit-compilation,2027-01-20,27,5548,HIGH (91th pct),MEDIUM (65th pct),0.6591,0.0725,Subs per team ↑; Dataset size ↓; Top-10 bunching ↑
+2026-12-24 12:06,Novartis - Breast Cancer Progression Prediction,novartis-breastcancer,2027-03-18,84,3620,HIGH (100th pct),HIGH (96th pct),0.8649,0.139,Ties in top 10% ↑; Top-10 bunching ↑; Code competition ↑
